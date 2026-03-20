@@ -3,6 +3,8 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Navbar from './components/header/Navbar';
 import Home from './pages/Home';
 import Footer from './components/footer/Footer';
+import AboutUs from './pages/AboutUs';
+import ProductsPage from './pages/ProductsPage';
 
 
 // Import your page components
@@ -15,13 +17,13 @@ function App() {
         <Navbar />
         <Routes>
           <Route path="/" element={<Home />} />
-          {/* <Route path="/about" element={<About />} />
-          <Route path="/products" element={<Products />} />
-          <Route path="/products/seeds" element={<Products category="seeds" />} />
-          <Route path="/products/grains" element={<Products category="grains" />} />
-          <Route path="/products/spices" element={<Products category="spices" />} />
-          <Route path="/products/herbs" element={<Products category="herbs" />} />
-          <Route path="/infrastructure" element={<Infrastructure />} />
+          <Route path="/about" element={<AboutUs />} />
+          <Route path="/products" element={<ProductsPage />} />
+          <Route path="/products/seeds" element={<ProductsPage category="seeds" />} />
+          <Route path="/products/grains" element={<ProductsPage category="grains" />} />
+          <Route path="/products/spices" element={<ProductsPage category="spices" />} />
+          <Route path="/products/herbs" element={<ProductsPage category="herbs" />} />
+          {/* <Route path="/infrastructure" element={<Infrastructure />} />
           <Route path="/kisanagro" element={<KisanAgro />} />
           <Route path="/certificates" element={<Certificates />} />
           <Route path="/certificates/usda" element={<CertificateDetail type="usda" />} />
