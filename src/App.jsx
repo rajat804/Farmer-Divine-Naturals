@@ -5,6 +5,9 @@ import Home from './pages/Home';
 import Footer from './components/footer/Footer';
 import AboutUs from './pages/AboutUs';
 import ProductsPage from './pages/ProductsPage';
+import InfrastructurePage from './pages/InfrastructurePage';
+import Certificates from './pages/Certificates';
+import Blog from './pages/Blog';
 
 
 // Import your page components
@@ -23,10 +26,11 @@ function App() {
           <Route path="/products/grains" element={<ProductsPage category="grains" />} />
           <Route path="/products/spices" element={<ProductsPage category="spices" />} />
           <Route path="/products/herbs" element={<ProductsPage category="herbs" />} />
-          {/* <Route path="/infrastructure" element={<Infrastructure />} />
-          <Route path="/kisanagro" element={<KisanAgro />} />
+          <Route path="/infrastructure" element={<InfrastructurePage />} />
           <Route path="/certificates" element={<Certificates />} />
-          <Route path="/certificates/usda" element={<CertificateDetail type="usda" />} />
+          <Route path="/blog" element={<Blog />} />
+
+          {/* <Route path="/certificates/usda" element={<CertificateDetail type="usda" />} />
           <Route path="/certificates/brgs" element={<CertificateDetail type="brgs" />} />
           <Route path="/certificates/sedex" element={<CertificateDetail type="sedex" />} />
           <Route path="/news-events" element={<NewsEvents />} />
@@ -34,7 +38,6 @@ function App() {
           <Route path="/events" element={<Events />} />
           <Route path="/press" element={<Press />} />
           <Route path="/media" element={<Media />} />
-          <Route path="/blog" element={<Blog />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/search" element={<Search />} />
           <Route path="/brochure" element={<Brochure />} />
