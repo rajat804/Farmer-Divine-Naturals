@@ -8,6 +8,7 @@ import ProductsPage from './pages/ProductsPage';
 import InfrastructurePage from './pages/InfrastructurePage';
 import Certificates from './pages/Certificates';
 import Blog from './pages/Blog';
+import ScrollToTop from './components/ScrollToTop';
 
 
 // Import your page components
@@ -17,6 +18,7 @@ import Blog from './pages/Blog';
 function App() {
   return (
     <Router>
+      <ScrollToTop />
         <Navbar />
         <Routes>
           <Route path="/" element={<Home />} />
