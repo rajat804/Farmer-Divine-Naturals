@@ -6,6 +6,7 @@ import {
   FiDownload, FiChevronDown 
 } from 'react-icons/fi';
 import { FaLeaf, FaSeedling } from 'react-icons/fa';
+import SearchModal from '../SearchModal';
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -170,9 +171,7 @@ const Navbar = () => {
               ))}
               
               {/* Search Link */}
-              <Link to="/search" className="p-2 text-gray-600 hover:text-emerald-600 transition-colors">
-                <FiSearch className="w-5 h-5" />
-              </Link>
+              <SearchModal />
             </div>
 
             {/* Download Button - Desktop */}
