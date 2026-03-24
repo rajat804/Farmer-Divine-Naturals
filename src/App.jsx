@@ -9,6 +9,11 @@ import InfrastructurePage from './pages/InfrastructurePage';
 import Certificates from './pages/Certificates';
 import Blog from './pages/Blog';
 import ScrollToTop from './components/ScrollToTop';
+import NewsEvents from './pages/NewsEvents';
+import ContactUs from './pages/ContactUs';
+import FAQPage from './pages/FAQPage';
+import PrivacyPolicy from './pages/PrivacyPolicy';
+import TermsConditions from './pages/TermsConditions';
 
 
 // Import your page components
@@ -31,16 +36,19 @@ function App() {
           <Route path="/infrastructure" element={<InfrastructurePage />} />
           <Route path="/certificates" element={<Certificates />} />
           <Route path="/blog" element={<Blog />} />
+          <Route path="/news-events" element={<NewsEvents />} />
+          <Route path="/news" element={<NewsEvents />} />
+          <Route path="/events" element={<NewsEvents />} />
+          <Route path="/press" element={<NewsEvents />} />
+          <Route path="/media" element={<NewsEvents />} />
+          <Route path="/contact" element={<ContactUs />} />
+          <Route path="/faqs" element={<FAQPage />} />
+          <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+          <Route path="/terms" element={<TermsConditions />} />
 
           {/* <Route path="/certificates/usda" element={<CertificateDetail type="usda" />} />
           <Route path="/certificates/brgs" element={<CertificateDetail type="brgs" />} />
           <Route path="/certificates/sedex" element={<CertificateDetail type="sedex" />} />
-          <Route path="/news-events" element={<NewsEvents />} />
-          <Route path="/news" element={<News />} />
-          <Route path="/events" element={<Events />} />
-          <Route path="/press" element={<Press />} />
-          <Route path="/media" element={<Media />} />
-          <Route path="/contact" element={<Contact />} />
           <Route path="/search" element={<Search />} />
           <Route path="/brochure" element={<Brochure />} />
           <Route path="/enquire" element={<Enquire />} /> */}
