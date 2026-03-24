@@ -242,6 +242,13 @@ const Footer = () => {
           </div>
         </div>
       </div>
+      {/* Scroll to top button */}
+      <button
+        onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+        className="fixed bottom-8 right-8 bg-emerald-600 text-white p-3 rounded-full shadow-lg hover:bg-emerald-700 transition-all hover:scale-110 z-40"
+      >
+        <FaArrowRight className="w-5 h-5 rotate-[-90deg]" />
+      </button>
     </footer>
   );
 };
