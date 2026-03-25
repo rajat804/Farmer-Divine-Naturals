@@ -6,7 +6,7 @@ import {
   FaLeaf, FaSeedling, FaArrowRight, FaCcVisa, FaCcMastercard,
   FaCcPaypal, FaCcAmex, FaTruck, FaShieldAlt, FaUndo
 } from 'react-icons/fa';
-
+import { assets } from '../../assets/assets';
 const Footer = () => {
   const currentYear = new Date().getFullYear();
 
@@ -52,9 +52,12 @@ const Footer = () => {
           <div>
             <div className="flex items-center gap-2 mb-4">
               <FaSeedling className="w-8 h-8 text-emerald-500" />
-              <div>
-                <h3 className="text-xl font-bold text-white">KISAN</h3>
-                <p className="text-xs text-emerald-500 -mt-1">AGRO</p>
+              <div className="flex items-center">
+                <img
+                  src={assets.logo}
+                  alt="Company Logo"
+                  className="h-15 w-auto sm:h-10 md:h-20 object-contain transition-transform duration-300 group-hover:scale-105"
+                />
               </div>
             </div>
             
