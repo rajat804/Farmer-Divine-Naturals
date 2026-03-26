@@ -21,6 +21,8 @@ import Dashboard from "./pages/admin/Dashboard";
 import WebsiteLayout from "./layouts/WebsiteLayout";
 import AdminLayout from "./layouts/AdminLayout";
 import Todo from "./pages/admin/Todo";
+import ProductForm from "./pages/admin/ProductForm";
+import ProductList from "./pages/admin/ProductList";
 
 function App() {
   return (
@@ -68,11 +70,12 @@ function App() {
         {/* Admin layout */}
         <Route path="/admin" element={<AdminLayout />}>
           <Route path="dashboard" element={<Dashboard />} />
-          <Route path="products" element={<Todo />} />
-        <Route path="orders" element={<Todo />} />
-        <Route path="users" element={<Todo />} />
-        <Route path="analytics" element={<Todo />} />
-        <Route path="settings" element={<Todo />} />
+          <Route path="products" element={<ProductForm />} />
+          <Route path="show-products" element={<ProductList/>} />
+          <Route path="orders" element={<Todo />} />
+          <Route path="users" element={<Todo />} />
+          <Route path="analytics" element={<Todo />} />
+          <Route path="settings" element={<Todo />} />
         </Route>
       </Routes>
     </Router>
