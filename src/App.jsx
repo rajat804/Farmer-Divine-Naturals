@@ -23,6 +23,7 @@ import AdminLayout from "./layouts/AdminLayout";
 import Todo from "./pages/admin/Todo";
 import ProductForm from "./pages/admin/ProductForm";
 import ProductList from "./pages/admin/ProductList";
+import EditProduct from "./pages/admin/EditProduct";
 
 function App() {
   return (
@@ -72,6 +73,7 @@ function App() {
           <Route path="dashboard" element={<Dashboard />} />
           <Route path="products" element={<ProductForm />} />
           <Route path="show-products" element={<ProductList/>} />
+          <Route path="products/edit/:id" element={<EditProduct/>} />
           <Route path="orders" element={<Todo />} />
           <Route path="users" element={<Todo />} />
           <Route path="analytics" element={<Todo />} />
